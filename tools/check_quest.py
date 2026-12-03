@@ -18,7 +18,15 @@ local replicatedStorage = {WaitForChild = function(self) return self end}
 local services = {
     Players = { PlayerRemoving = {Connect = function(_, callback) leaving = callback end} },
     ReplicatedStorage = replicatedStorage,
-    Lighting = {},
+    Lighting = {
+        FindFirstChild = function(self, name)
+            return self[name]
+        end,
+        Add = function(self, name, value)
+            self[name] = value
+            return value
+        end,
+    },
 }
 local game = { GetService = function(_, name) return services[name] end }
 local axis = {__sub = function(a, b)
@@ -51,7 +59,12 @@ local function require() return rules end
 local os = {clock = function() return clock end}
 local Color3 = {fromRGB = function(...) return {...} end}
 local Instance = {new = function(kind)
-    if kind == "Atmosphere" then return {} end
+    if kind == "Atmosphere" or kind == "BloomEffect" or kind == "DepthOfFieldEffect" then
+        return setmetatable({
+            Destroy = function() end,
+            Parent = nil,
+        }, {})
+    end
     assert(kind == "RemoteEvent")
     return {
         OnServerEvent = { Connect = function(_, callback) acceptAttempt = callback end },

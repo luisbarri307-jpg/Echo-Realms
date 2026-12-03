@@ -39,3 +39,4 @@ En una sesión real de Studio con cliente y servidor, el equipo utilizó E y F e
 - Validación técnica final: StyLua pasó, Selene pasó con cero errores, Luau pasó el arnés y Rojo compiló ambos lugares.
 - Studio Play confirmó HUD, cristal, Kael y RemoteEvent de diálogo.
 - Pendiente físico: recorrido con móvil real, mando real y prueba con dos jugadores simultáneos.
+- Fase 1 cinematográfica: Runtime Studio confirmó 16 caminos naturales, 12 arcos de ruina, 42 arbustos encantados, Bloom y DepthOfField.

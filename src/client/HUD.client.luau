@@ -3,6 +3,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local TweenService = game:GetService("TweenService")
 local UserInputService = game:GetService("UserInputService")
 local RunService = game:GetService("RunService")
+local Lighting = game:GetService("Lighting")
 
 local player = Players.LocalPlayer
 local Resonance = require(ReplicatedStorage:WaitForChild("EchoShared"):WaitForChild("Resonance"))
@@ -28,6 +29,35 @@ crystalAura.Rate = 5
 crystalAura.Speed = NumberRange.new(0.8, 2.2)
 crystalAura.SpreadAngle = Vector2.new(180, 180)
 crystalAura.Parent = crystal
+
+local lowPower = UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled
+if lowPower then
+	crystalAura.Rate = 3
+	crystalAura.Speed = NumberRange.new(0.35, 1.2)
+	local depth = Lighting:FindFirstChild("SylvaraDepth")
+	if depth then
+		depth.FarIntensity = 0.04
+	end
+	local bloom = Lighting:FindFirstChild("SylvaraBloom")
+	if bloom then
+		bloom.Intensity = 0.18
+	end
+end
+
+local crystalBaseCFrame = crystal.CFrame
+local crystalFloat = Instance.new("CFrameValue")
+crystalFloat.Value = crystalBaseCFrame
+crystalFloat.Changed:Connect(function(value)
+	crystal.CFrame = value
+end)
+if not lowPower then
+	local floatTween = TweenService:Create(
+		crystalFloat,
+		TweenInfo.new(2.4, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut, -1, true),
+		{ Value = crystalBaseCFrame * CFrame.new(0, 0.75, 0) }
+	)
+	floatTween:Play()
+end
 
 local gui = Instance.new("ScreenGui")
 gui.Name = "EchoHUD"

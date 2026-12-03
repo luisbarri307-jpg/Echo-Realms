@@ -86,6 +86,33 @@ Lighting.ClockTime = 15.8
 Lighting.Brightness = 2
 Lighting.Ambient = Color3.fromRGB(65, 84, 81)
 Lighting.OutdoorAmbient = Color3.fromRGB(112, 134, 110)
+Lighting.EnvironmentDiffuseScale = 0.28
+Lighting.EnvironmentSpecularScale = 0.68
+Lighting.ClockTime = 15.8
+Lighting.GeographicLatitude = 18
+
+local existingBloom = Lighting:FindFirstChild("SylvaraBloom")
+if existingBloom then
+	existingBloom:Destroy()
+end
+local bloom = Instance.new("BloomEffect")
+bloom.Name = "SylvaraBloom"
+bloom.Intensity = 0.32
+bloom.Size = 38
+bloom.Threshold = 1.05
+bloom.Parent = Lighting
+
+local existingDof = Lighting:FindFirstChild("SylvaraDepth")
+if existingDof then
+	existingDof:Destroy()
+end
+local depth = Instance.new("DepthOfFieldEffect")
+depth.Name = "SylvaraDepth"
+depth.FarIntensity = 0.12
+depth.NearIntensity = 0.08
+depth.FocusDistance = 28
+depth.InFocusRadius = 42
+depth.Parent = Lighting
 local atmosphere = Instance.new("Atmosphere")
 atmosphere.Density = 0.26
 atmosphere.Color = Color3.fromRGB(192, 220, 195)

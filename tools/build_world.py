@@ -9,6 +9,27 @@ import xml.etree.ElementTree as xml
 ROOT = Path(__file__).resolve().parents[1]
 ids = count()
 GRASS, WOOD, SLATE, NEON, GLASS = 1280, 512, 800, 288, 1568
+TERRAIN_PROFILE = {
+    "pradera": (53, 93, 68),
+    "sendas": (103, 125, 100),
+    "ruinas": (72, 106, 101),
+    "agua": (40, 141, 142),
+}
+
+
+def cinematic_foliage(parent, rng):
+    for index in range(42):
+        angle = tau * (index / 42)
+        radius = 24 + rng.uniform(8, 58)
+        px = radius * cos(angle)
+        pz = -4 + radius * sin(angle)
+        if abs(px) < 10 and abs(pz + 42) < 24:
+            continue
+        height = rng.uniform(2.2, 4.8)
+        part(parent, "Arbusto encantado", (px, height * 0.28, pz),
+             (rng.uniform(2.0, 4.2), height * 0.56, rng.uniform(2.0, 4.2)),
+             rng.choice([(36, 89, 67), (53, 126, 88), (82, 143, 101)]),
+             GRASS, shape=0, collide=False)
 
 
 def document():
@@ -84,9 +105,26 @@ def build_world():
     gold = (244, 198, 106)
     forest_color = (46, 116, 88)
     part(ground, "Pradera", (0, -2, -4), (170, 4, 164), (53, 93, 68), GRASS)
+    for index in range(16):
+        angle = tau * index / 16
+        radius = 18 + (index % 4) * 4
+        px = radius * cos(angle)
+        pz = -4 + radius * sin(angle)
+        part(ground, "Camino natural", (px, -1.82, pz),
+             (5.8, 0.36, 3.8), TERRAIN_PROFILE["sendas"], SLATE,
+             yaw=index * 22.5, collide=True)
+    for index in range(18):
+        px = -68 + index * 8
+        pz = -4 + sin(index * 0.8) * 11
+        part(ground, "Raiz natural", (px, 0.15, pz),
+             (7.5, 0.8, 1.2), (70, 61, 49), WOOD,
+             yaw=index * 17, collide=False)
     part(ground, "Islote del santuario", (0, -0.65, -38), (49, 1.5, 45), (74, 116, 88), GRASS, shape=0)
     part(ground, "Manantial", (35, 0.06, -35), (30, 0.15, 37), (40, 141, 142), GLASS,
          shape=0, collide=False, transparency=0.23)
+
+    rng = Random(4812)
+    cinematic_foliage(forest, rng)
     for lane in range(7):
         x = 29 + lane * 2.0
         part(ground, "Cascada de Sylvara", (x, 10.5 - lane % 2 * 0.25, -43),
@@ -113,7 +151,6 @@ def build_world():
     prop(spawn, "bool", "Neutral", "true")
     prop(spawn, "int", "Duration", 0)
 
-    rng = Random(4812)
     for x in range(-75, 76, 13):
         for z in range(-77, 74, 12):
             px, pz = x + rng.uniform(-4, 4), z + rng.uniform(-4, 4)
@@ -147,6 +184,13 @@ def build_world():
         # A Roblox cylinder runs along its local X axis.
         part(temple, "Basamento", (0, 0.4 + 0.65 * index, -42), (0.9, diameter, diameter),
              stone, SLATE, shape=2, tilt=90)
+    for index in range(12):
+        angle = tau * index / 12
+        px = 20 * cos(angle)
+        pz = -42 + 20 * sin(angle)
+        part(temple, "Arco de ruina", (px, 1.4, pz),
+             (2.1, 2.8, 3.8), stone, SLATE,
+             yaw=index * 30, collide=True)
 
     for index in range(10):
         angle = tau * index / 10

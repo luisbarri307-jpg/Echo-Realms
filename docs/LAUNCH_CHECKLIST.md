@@ -9,6 +9,7 @@
 - [ ] Probar el recorrido en móvil físico.
 - [ ] Probar los controles con mando físico.
 - [ ] Revisar la consola después de publicar y retirar IDs externos heredados del avatar/plantilla.
+- [ ] Guardar manualmente desde el lugar abierto creado desde autosave con Archivo → Guardar como.
 
 ## Contenido visual
 - [x] Sylvara funcional.

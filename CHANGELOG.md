@@ -15,6 +15,7 @@
 - Kael y las criaturas originales se generan con geometría propia sin IDs externos.
 - El personaje Kael tiene diálogo mediante `CharacterDialogue` y distancia validada por el servidor.
 - Se eliminó la textura y el sonido externos del aura y el HUD. No quedan IDs numéricos en fuente/modelo.
+- Fase 1 cinematográfica: caminos naturales, raíces, vegetación, arcos de ruina, Bloom y DepthOfField.
 
 ## v0.1 · El Despertar de Sylvara · 2 de diciembre de 2026
 
