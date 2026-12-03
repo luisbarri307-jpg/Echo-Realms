@@ -9,7 +9,7 @@ Desde la raíz del proyecto, ejecuta `python tools/check_quest.py RUTA_AL_EJECUT
 | Usar Pulso junto al sello simple | Aparece la pista de una sola voz. El jugador puede volver a intentarlo |
 | Usar Pulso junto al sello doble | La proyección revela el cierre del paso. El servidor registra 40 EXP y tres fragmentos |
 | Antes de resolver el sello | El puente antiguo permanece invisible y sin colisión |
-| Después de resolver el sello | El puente antiguo aparece, permite cruzar y mantiene las runas visibles |
+| Después de resolver el sello | El servidor activa las 7 piezas del puente: visibles, colisionables y con runas visibles |
 | Repetir la acción y reaparecer | Se mantiene la recompensa original y el diario sigue disponible |
 | Ejecutar dos clientes locales y completar con uno | El segundo jugador conserva su objetivo inicial |
 | Usar la acción táctil, E y X en mando | Cada entrada activa la acción contextual. El texto y los botones siguen accesibles |
@@ -32,3 +32,4 @@ En una sesión real de Studio con cliente y servidor, el equipo utilizó E y F e
 - Luau 0.748 pasó el arnés de misión con alcance, enfriamiento, Eco, sellos, recompensa única y aislamiento entre jugadores.
 - StyLua terminó la revisión de formato.
 - El puente antiguo quedó definido como siete piezas ocultas y sin colisión antes de completar la misión.
+- Prueba real del 3 de diciembre de 2026 en Studio: el servidor asignó 40 EXP y 3 fragmentos, completó `SylvaraAwakened` y activó las 7 piezas con transparencia visible y colisión.

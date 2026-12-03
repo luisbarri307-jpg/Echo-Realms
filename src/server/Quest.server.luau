@@ -3,6 +3,18 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Lighting = game:GetService("Lighting")
 local Resonance = require(ReplicatedStorage:WaitForChild("EchoShared"):WaitForChild("Resonance"))
 local crystal = workspace:WaitForChild("Sylvara"):WaitForChild("ResonanceCrystal")
+local bridge = workspace:WaitForChild("Sylvara"):WaitForChild("EchoBridge")
+
+local function setBridgeUnlocked(unlocked)
+	for _, piece in bridge:GetDescendants() do
+		if piece:IsA("BasePart") then
+			piece.CanCollide = unlocked
+			piece.Transparency = unlocked and 0.08 or 1
+		end
+	end
+end
+
+setBridgeUnlocked(false)
 
 Lighting.ClockTime = 15.8
 Lighting.Brightness = 2
@@ -65,6 +77,7 @@ activation.OnServerEvent:Connect(function(player)
 		player:SetAttribute("FragmentosDeEco", 3)
 		player:SetAttribute("Experiencia", 40)
 		player:SetAttribute(Resonance.CompleteAttribute, true)
+		setBridgeUnlocked(true)
 	end
 end)
 

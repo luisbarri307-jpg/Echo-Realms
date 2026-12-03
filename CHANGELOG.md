@@ -6,6 +6,7 @@
 - El arnés de misión informa claramente si falta la CLI de Luau y acepta una ruta o un ejecutable disponible en `PATH`.
 - Los archivos de bloqueo de Studio quedan excluidos del control de versiones.
 - El puente antiguo permanece oculto y sin colisión hasta completar El Despertar.
+- La activación del puente ahora la valida el servidor y se aplica a las siete piezas compartidas.
 
 ## v0.1 · El Despertar de Sylvara · 2 de diciembre de 2026
 

@@ -28,9 +28,23 @@ end}
 local function position(x, y, z) return setmetatable({x = x, y = y or 0, z = z or 0}, axis) end
 local function child(self, name) return assert(self[name], name) end
 local crystal = {Position = position(0)}
+local bridgePieces = {}
+for index = 1, 7 do
+    table.insert(bridgePieces, {
+        CanCollide = false,
+        Transparency = 1,
+        IsA = function(_, kind) return kind == "BasePart" end,
+    })
+end
+local bridge = {
+    GetDescendants = function()
+        return bridgePieces
+    end,
+}
 local level = {
     WaitForChild = child, ResonanceCrystal = crystal,
     SelloSimple = {Position = position(-30)}, SelloDoble = {Position = position(30)},
+    EchoBridge = bridge,
 }
 local workspace = {WaitForChild = child, Sylvara = level}
 local function require() return rules end
@@ -91,6 +105,13 @@ first.Character.root.Position = level.SelloDoble.Position
 clock += rules.Cooldown
 acceptAttempt(first)
 assert(first[attribute] and first.Experiencia == 40 and first.FragmentosDeEco == 3, "Reward")
+local visible = 0
+local collidable = 0
+for _, piece in bridgePieces do
+    if piece.Transparency < 1 then visible += 1 end
+    if piece.CanCollide then collidable += 1 end
+end
+assert(visible == 7 and collidable == 7, "The awakening must unlock all bridge pieces")
 assert(second.writes == 0, "Quest completion must be per player")
 local writes = first.writes
 clock += rules.Cooldown
@@ -108,7 +129,7 @@ second.Character.root.Position = level.SelloDoble.Position
 clock += rules.Cooldown
 acceptAttempt(second)
 assert(second[attribute] and second.Experiencia == 40, "Respawn lost session progress")
-print("OK: alcance, enfriamiento, Eco, sellos, recompensa unica, aislamiento, vida y reaparicion")
+print("OK: alcance, enfriamiento, Eco, sellos, recompensa unica, aislamiento, vida, reaparicion y puente")
 """
 
 executable = sys.argv[1] if len(sys.argv) > 1 else shutil.which("luau")
