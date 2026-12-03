@@ -212,6 +212,37 @@ def build_world():
             part(moth, "Ala de hoja", (2 + side * length / 2, 4.6, z),
                  (length, 0.16, length * 0.65), (40, 224, 210), GLASS,
                  shape=0, yaw=side*20, tilt=side*22, collide=False)
+
+    kael = item(world, "Model", "Kael")[0]
+    kael_parts = (
+        ("Torso", (0, 3.4, 54), (2.4, 3.2, 1.3), (62, 66, 82), SLATE),
+        ("Cabeza", (0, 6.1, 54), (1.6, 1.6, 1.6), (171, 142, 112), 256),
+        ("Pierna izquierda", (-0.72, 1.1, 54), (0.78, 2.4, 0.9), (52, 55, 70), SLATE),
+        ("Pierna derecha", (0.72, 1.1, 54), (0.78, 2.4, 0.9), (52, 55, 70), SLATE),
+    )
+    for name, position, size, color, material in kael_parts:
+        part(kael, name, position, size, color, material)
+    for side in (-1, 1):
+        part(kael, "Brazo", (side * 1.55, 3.55, 54), (0.68, 2.8, 0.78),
+             (171, 142, 112), 256)
+        part(kael, "Hombrera", (side * 1.28, 4.75, 54), (1.15, 0.48, 1.15),
+             gold if side < 0 else (62, 66, 82), SLATE)
+    part(kael, "Nucleo de explorador", (0, 3.5, 53.28), (0.42, 0.42, 0.18),
+         mint, NEON, shape=0, collide=False)
+
+    for index, (name, position) in enumerate((
+        ("Lumen guardian", (8, 1.2, 32)),
+        ("Lumen guardian", (-10, 1.2, 18)),
+        ("Moth echo", (18, 1.3, 5)),
+    )):
+        creature = item(world, "Model", name)[0]
+        part(creature, "Cuerpo", position, (1.4, 1.1, 2.2),
+             mint if index < 2 else gold, NEON, shape=0, collide=False)
+        for side in (-1, 1):
+            part(creature, "Oreja" if index < 2 else "Ala",
+                 (position[0] + side * 0.82, position[1] + 0.5, position[2]),
+                 (0.42, 0.9, 0.18), mint if index < 2 else gold,
+                 NEON, shape=0, yaw=side * 18, collide=False)
     return root
 
 

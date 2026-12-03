@@ -12,6 +12,9 @@
 - La referencia visual de Higgsfield quedó registrada en `assets/references` y no se usa como fondo plano.
 - El generador añade gruta, cascada 3D, niebla, guardias de altar y una aura local del cristal.
 - La paleta compartida `VisualPalette` se integra en la interfaz y mantiene los colores oficiales.
+- Kael y las criaturas originales se generan con geometría propia sin IDs externos.
+- El personaje Kael tiene diálogo mediante `CharacterDialogue` y distancia validada por el servidor.
+- Se eliminó la textura y el sonido externos del aura y el HUD. No quedan IDs numéricos en fuente/modelo.
 
 ## v0.1 · El Despertar de Sylvara · 2 de diciembre de 2026
 

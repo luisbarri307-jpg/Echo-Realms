@@ -8,6 +8,7 @@ local player = Players.LocalPlayer
 local Resonance = require(ReplicatedStorage:WaitForChild("EchoShared"):WaitForChild("Resonance"))
 local VisualPalette = require(ReplicatedStorage:WaitForChild("EchoShared"):WaitForChild("VisualPalette"))
 local activation = ReplicatedStorage:WaitForChild("ActivateResonance")
+local characterDialogue = ReplicatedStorage:WaitForChild("CharacterDialogue")
 local sylvara = workspace:WaitForChild("Sylvara")
 local crystal = sylvara:WaitForChild("ResonanceCrystal")
 local bridge = sylvara:WaitForChild("EchoBridge")
@@ -17,7 +18,6 @@ local ink = VisualPalette.DeepBlue
 
 local crystalAura = Instance.new("ParticleEmitter")
 crystalAura.Name = "AuraDeResonancia"
-crystalAura.Texture = "rbxasset://textures/particles/sparkles_main.dds"
 crystalAura.Color = ColorSequence.new(VisualPalette.Resonance)
 crystalAura.Size = NumberSequence.new({
 	NumberSequenceKeypoint.new(0, 0.12),
@@ -33,6 +33,77 @@ local gui = Instance.new("ScreenGui")
 gui.Name = "EchoHUD"
 gui.ResetOnSpawn = false
 gui.ScreenInsets = Enum.ScreenInsets.CoreUISafeInsets
+
+local menuOpen = false
+local menu = Instance.new("Frame")
+menu.Name = "MenuDeExploracion"
+menu.AnchorPoint = Vector2.new(0.5, 0.5)
+menu.Position = UDim2.fromScale(0.5, 0.5)
+menu.Size = UDim2.fromOffset(420, 280)
+menu.BackgroundColor3 = ink
+menu.BackgroundTransparency = 0.04
+menu.Visible = false
+menu.Parent = gui
+
+local function decorateMenu(target, radius)
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, radius)
+	corner.Parent = target
+end
+decorateMenu(menu, 16)
+
+local menuStroke = Instance.new("UIStroke")
+menuStroke.Color = aqua
+menuStroke.Transparency = 0.45
+menuStroke.Parent = menu
+
+local menuTitle = Instance.new("TextLabel")
+menuTitle.Name = "Titulo"
+menuTitle.Position = UDim2.fromOffset(24, 16)
+menuTitle.Size = UDim2.new(1, -48, 0, 34)
+menuTitle.BackgroundTransparency = 1
+menuTitle.Text = "DIARIO DEL EXPLORADOR"
+menuTitle.Font = Enum.Font.GothamBold
+menuTitle.TextSize = 20
+menuTitle.TextColor3 = aqua
+menuTitle.TextXAlignment = Enum.TextXAlignment.Left
+menuTitle.Parent = menu
+
+local menuStatus = Instance.new("TextLabel")
+menuStatus.Name = "Contenido"
+menuStatus.Position = UDim2.fromOffset(24, 58)
+menuStatus.Size = UDim2.new(1, -48, 0, 150)
+menuStatus.BackgroundTransparency = 1
+menuStatus.Text =
+	"Misiones\n• El Despertar: disponible\n\nInventario\n• Guante de Resonancia\n\nMapa\n• Claro · Santuario · Mirador"
+menuStatus.Font = Enum.Font.GothamMedium
+menuStatus.TextSize = 15
+menuStatus.TextColor3 = VisualPalette.Light
+menuStatus.TextWrapped = true
+menuStatus.TextXAlignment = Enum.TextXAlignment.Left
+menuStatus.TextYAlignment = Enum.TextYAlignment.Top
+menuStatus.Parent = menu
+
+local closeMenu = Instance.new("TextButton")
+closeMenu.Name = "CerrarMenu"
+closeMenu.AnchorPoint = Vector2.new(1, 1)
+closeMenu.Position = UDim2.new(1, -20, 1, -16)
+closeMenu.Size = UDim2.fromOffset(108, 38)
+closeMenu.Text = "CERRAR"
+closeMenu.Font = Enum.Font.GothamBold
+closeMenu.TextSize = 14
+closeMenu.TextColor3 = ink
+closeMenu.BackgroundColor3 = aqua
+closeMenu.BorderSizePixel = 0
+closeMenu.Parent = menu
+
+local closeCorner = Instance.new("UICorner")
+closeCorner.CornerRadius = UDim.new(0, 9)
+closeCorner.Parent = closeMenu
+closeMenu.Activated:Connect(function()
+	menuOpen = false
+	menu.Visible = false
+end)
 
 local card = Instance.new("Frame")
 card.Size = UDim2.new(1, -32, 0, 112)
@@ -118,7 +189,6 @@ local visitedOverlook = false
 local twin = sylvara:WaitForChild("SelloDoble")
 local single = sylvara:WaitForChild("SelloSimple")
 local tone = Instance.new("Sound")
-tone.SoundId = "rbxasset://sounds/electronicpingshort.wav"
 tone.Volume = 0.4
 tone.Parent = gui
 
@@ -324,6 +394,11 @@ end
 local function activate()
 	if complete() then
 		journalOpen = not journalOpen
+		menuOpen = journalOpen
+		menu.Visible = menuOpen
+		menuStatus.Text = journalOpen
+				and "Diario · Primer Pulso\n\nAlguien cerró el paso desde dentro.\n\nRecompensas\n• 40 EXP\n• 3 Fragmentos de Eco\n\nPróximo objetivo\n• Leer el monolito del mirador"
+			or "Misiones\n• El Despertar: disponible\n\nInventario\n• Guante de Resonancia\n\nMapa\n• Claro · Santuario · Mirador"
 		refresh()
 		return
 	end
@@ -352,6 +427,12 @@ activation.OnClientEvent:Connect(function(result)
 		feedbackUntil = os.clock() + 2.5
 		refresh()
 	end
+end)
+
+characterDialogue.OnClientEvent:Connect(function(speaker, words)
+	feedback = speaker .. ": «" .. words .. "»"
+	feedbackUntil = os.clock() + 5
+	refresh()
 end)
 
 local elapsed = 0
