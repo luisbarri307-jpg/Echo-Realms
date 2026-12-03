@@ -9,6 +9,9 @@
 - La activación del puente ahora la valida el servidor y se aplica a las siete piezas compartidas.
 - El progreso de Eco, 40 EXP, tres fragmentos y la misión completada se guardan mediante DataStore cuando el lugar está publicado y API Services está habilitado.
 - La creación del DataStore quedó limitada a servidores publicados, evitando bloqueos de inicialización en Studio local.
+- La referencia visual de Higgsfield quedó registrada en `assets/references` y no se usa como fondo plano.
+- El generador añade gruta, cascada 3D, niebla, guardias de altar y una aura local del cristal.
+- La paleta compartida `VisualPalette` se integra en la interfaz y mantiene los colores oficiales.
 
 ## v0.1 · El Despertar de Sylvara · 2 de diciembre de 2026
 

@@ -35,3 +35,4 @@ En una sesión real de Studio con cliente y servidor, el equipo utilizó E y F e
 - Prueba real del 3 de diciembre de 2026 en Studio: el servidor asignó 40 EXP y 3 fragmentos, completó `SylvaraAwakened` y activó las 7 piezas con transparencia visible y colisión.
 - Validación automatizada con persistencia incluida: alcance, enfriamiento, sellos, recompensa única, reaparición y puente pasan.
 - Prueba real del 2 de diciembre de 2026: Studio inició sin errores, completó Eco y el Pulso doble, registró 40 EXP y 3 fragmentos, y activó las 7 piezas visibles y colisionables del puente.
+- Validación visual local: el modelo regenerado contiene cascada, gruta, cristal y puente; Studio cargó el HUD, el cristal, la gruta y la cascada en modo Play.

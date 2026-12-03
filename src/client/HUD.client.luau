@@ -6,13 +6,28 @@ local RunService = game:GetService("RunService")
 
 local player = Players.LocalPlayer
 local Resonance = require(ReplicatedStorage:WaitForChild("EchoShared"):WaitForChild("Resonance"))
+local VisualPalette = require(ReplicatedStorage:WaitForChild("EchoShared"):WaitForChild("VisualPalette"))
 local activation = ReplicatedStorage:WaitForChild("ActivateResonance")
 local sylvara = workspace:WaitForChild("Sylvara")
 local crystal = sylvara:WaitForChild("ResonanceCrystal")
 local bridge = sylvara:WaitForChild("EchoBridge")
-local aqua = Color3.fromRGB(40, 224, 210)
+local aqua = VisualPalette.Resonance
 local muted = Color3.fromRGB(181, 207, 201)
-local ink = Color3.fromRGB(16, 27, 53)
+local ink = VisualPalette.DeepBlue
+
+local crystalAura = Instance.new("ParticleEmitter")
+crystalAura.Name = "AuraDeResonancia"
+crystalAura.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+crystalAura.Color = ColorSequence.new(VisualPalette.Resonance)
+crystalAura.Size = NumberSequence.new({
+	NumberSequenceKeypoint.new(0, 0.12),
+	NumberSequenceKeypoint.new(1, 0),
+})
+crystalAura.Lifetime = NumberRange.new(0.5, 1.2)
+crystalAura.Rate = 5
+crystalAura.Speed = NumberRange.new(0.8, 2.2)
+crystalAura.SpreadAngle = Vector2.new(180, 180)
+crystalAura.Parent = crystal
 
 local gui = Instance.new("ScreenGui")
 gui.Name = "EchoHUD"

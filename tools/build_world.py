@@ -71,19 +71,43 @@ def light(parent, color, brightness, reach):
 
 def build_world():
     root = document()
-    world, _ = item(root, "Model", "Sylvara")
-    ground, _ = item(world, "Folder", "Claro")
-    forest, _ = item(world, "Folder", "Bosque")
-    trail, _ = item(world, "Folder", "Sendero")
-    temple, _ = item(world, "Folder", "Santuario")
-    echoes, _ = item(world, "Folder", "EchoBridge")
+    world = item(root, "Model", "Sylvara")[0]
+    ground = item(world, "Folder", "Claro")[0]
+    forest = item(world, "Folder", "Bosque")[0]
+    trail = item(world, "Folder", "Sendero")[0]
+    temple = item(world, "Folder", "Santuario")[0]
+    echoes = item(world, "Folder", "EchoBridge")[0]
 
-    mint = (105, 240, 192)
+    mint = (40, 224, 210)
     stone = (72, 106, 101)
+    violet = (134, 93, 255)
+    gold = (244, 198, 106)
+    forest_color = (46, 116, 88)
     part(ground, "Pradera", (0, -2, -4), (170, 4, 164), (53, 93, 68), GRASS)
     part(ground, "Islote del santuario", (0, -0.65, -38), (49, 1.5, 45), (74, 116, 88), GRASS, shape=0)
     part(ground, "Manantial", (35, 0.06, -35), (30, 0.15, 37), (40, 141, 142), GLASS,
          shape=0, collide=False, transparency=0.23)
+    for lane in range(7):
+        x = 29 + lane * 2.0
+        part(ground, "Cascada de Sylvara", (x, 10.5 - lane % 2 * 0.25, -43),
+             (1.7, 21, 1.0), (104, 211, 224), GLASS,
+             tilt=-5, collide=False, transparency=0.18)
+        if lane % 2 == 0:
+            part(ground, "Roca de cascada", (x, 3.8, -42.5),
+                 (2.4, 7.6, 2.4), stone, SLATE, shape=0)
+    for mist in range(8):
+        part(ground, "Niebla del santuario", (28 + mist * 1.4, 0.8, -36 + (mist % 3) * 2),
+             (4.5, 1.1, 2.8), (220, 236, 227), GLASS,
+             collide=False, transparency=0.72)
+    part(ground, "Entrada de gruta", (-54, 5.5, -58), (18, 11, 1), (38, 61, 57), SLATE,
+         shape=0)
+    part(ground, "Marco de gruta", (-54, 8.5, -57), (20, 2.2, 2.2), stone, SLATE)
+    part(ground, "Apertura de gruta", (-54, 4.8, -56.8), (9.5, 8.5, 1.2), (12, 24, 29), SLATE,
+         shape=0)
+    for index in range(5):
+        part(ground, "Cristal de gruta", (-58 + index * 2.1, 2.2 + index % 2 * 0.7, -55),
+             (1.2, 4.2 + index % 3, 1.2), violet if index % 2 else mint,
+             NEON, tilt=12 + index * 5, yaw=index * 31, collide=False)
     _, spawn = part(world, "Llegada a Sylvara", (0, 0.3, 59), (9, 0.6, 8), mint, SLATE,
                     kind="SpawnLocation", transparency=1, collide=False)
     prop(spawn, "bool", "Neutral", "true")
@@ -136,6 +160,13 @@ def build_world():
 
     crystal, _ = part(world, "ResonanceCrystal", (0, 6, -42), (3.6, 6.7, 3.6),
                       mint, NEON, yaw=31, tilt=28, collide=False)
+    for side in (-1, 1):
+        part(temple, "Faceta del cristal", (side * 1.35, 6.2, -42), (1.8, 5.8, 1.8),
+             mint, NEON, kind="WedgePart", tilt=28, yaw=31 + side * 18, collide=False)
+        part(temple, "Guardia del altar", (side * 7.5, 2.6, -42), (2.4, 5.2, 2.4),
+             stone, SLATE, yaw=side * 38)
+        part(temple, "Inscripcion violeta", (side * 7.5, 5.35, -42), (2.55, 0.22, 2.55),
+             violet, NEON, yaw=side * 38, collide=False)
     light(crystal, mint, 2, 23)
     for x, z in ((-3, -42), (3, -42), (0, -45), (0, -39)):
         part(temple, "Fragmento del altar", (x, 3.15, z), (0.9, 2.3, 0.9), (86, 188, 164),
@@ -173,7 +204,7 @@ def build_world():
              (244, 198, 106), NEON, shape=0, collide=False)
 
     # Original moth with leaf-shaped wings, resting by the first waystone.
-    moth, _ = item(world, "Model", "PolillaFaro")
+    moth = item(world, "Model", "PolillaFaro")[0]
     part(moth, "Abdomen", (2, 4.3, 46), (0.42, 0.48, 1.6), (244, 198, 106), NEON,
          shape=0, collide=False)
     for side in (-1, 1):
