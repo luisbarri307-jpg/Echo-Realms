@@ -121,7 +121,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX489">
+      <Item class="Part" referent="RBX496">
         <Properties>
           <string name="Name">Risco del salto</string>
           <bool name="Anchored">true</bool>
@@ -158,7 +158,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX490">
+      <Item class="Part" referent="RBX497">
         <Properties>
           <string name="Name">Risco del salto</string>
           <bool name="Anchored">true</bool>
@@ -195,7 +195,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX491">
+      <Item class="Part" referent="RBX498">
         <Properties>
           <string name="Name">Risco del salto</string>
           <bool name="Anchored">true</bool>
@@ -232,7 +232,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX492">
+      <Item class="Part" referent="RBX499">
         <Properties>
           <string name="Name">Risco del salto</string>
           <bool name="Anchored">true</bool>
@@ -269,7 +269,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX493">
+      <Item class="Part" referent="RBX500">
         <Properties>
           <string name="Name">Risco del salto</string>
           <bool name="Anchored">true</bool>
@@ -306,7 +306,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX494">
+      <Item class="Part" referent="RBX501">
         <Properties>
           <string name="Name">Risco del salto</string>
           <bool name="Anchored">true</bool>
@@ -343,7 +343,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX495">
+      <Item class="Part" referent="RBX502">
         <Properties>
           <string name="Name">Risco del salto</string>
           <bool name="Anchored">true</bool>
@@ -380,7 +380,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX496">
+      <Item class="Part" referent="RBX503">
         <Properties>
           <string name="Name">Velo de agua</string>
           <bool name="Anchored">true</bool>
@@ -417,7 +417,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX497">
+      <Item class="Part" referent="RBX504">
         <Properties>
           <string name="Name">Velo de agua</string>
           <bool name="Anchored">true</bool>
@@ -454,7 +454,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX498">
+      <Item class="Part" referent="RBX505">
         <Properties>
           <string name="Name">Velo de agua</string>
           <bool name="Anchored">true</bool>
@@ -491,7 +491,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX499">
+      <Item class="Part" referent="RBX506">
         <Properties>
           <string name="Name">Velo de agua</string>
           <bool name="Anchored">true</bool>
@@ -16569,7 +16569,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX470">
+      <Item class="Part" referent="RBX471">
         <Properties>
           <string name="Name">Piedra del eco</string>
           <bool name="Anchored">true</bool>
@@ -16606,7 +16606,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX472">
+      <Item class="Part" referent="RBX474">
         <Properties>
           <string name="Name">Piedra del eco</string>
           <bool name="Anchored">true</bool>
@@ -16643,7 +16643,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX474">
+      <Item class="Part" referent="RBX477">
         <Properties>
           <string name="Name">Piedra del eco</string>
           <bool name="Anchored">true</bool>
@@ -16680,7 +16680,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX476">
+      <Item class="Part" referent="RBX480">
         <Properties>
           <string name="Name">Piedra del eco</string>
           <bool name="Anchored">true</bool>
@@ -16717,7 +16717,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX478">
+      <Item class="Part" referent="RBX483">
         <Properties>
           <string name="Name">Piedra del eco</string>
           <bool name="Anchored">true</bool>
@@ -16754,7 +16754,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX480">
+      <Item class="Part" referent="RBX486">
         <Properties>
           <string name="Name">Piedra del eco</string>
           <bool name="Anchored">true</bool>
@@ -17499,7 +17499,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX482">
+      <Item class="Part" referent="RBX489">
         <Properties>
           <string name="Name">Monolito del mirador</string>
           <bool name="Anchored">true</bool>
@@ -17536,7 +17536,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX483">
+      <Item class="Part" referent="RBX490">
         <Properties>
           <string name="Name">Corona del mirador</string>
           <bool name="Anchored">true</bool>
@@ -17573,7 +17573,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX500">
+      <Item class="Part" referent="RBX507">
         <Properties>
           <string name="Name">Costilla del observatorio</string>
           <bool name="Anchored">true</bool>
@@ -17610,7 +17610,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX501">
+      <Item class="Part" referent="RBX508">
         <Properties>
           <string name="Name">Costilla del observatorio</string>
           <bool name="Anchored">true</bool>
@@ -17647,7 +17647,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX502">
+      <Item class="Part" referent="RBX509">
         <Properties>
           <string name="Name">Costilla del observatorio</string>
           <bool name="Anchored">true</bool>
@@ -17684,7 +17684,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX503">
+      <Item class="Part" referent="RBX510">
         <Properties>
           <string name="Name">Costilla del observatorio</string>
           <bool name="Anchored">true</bool>
@@ -17721,7 +17721,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX504">
+      <Item class="Part" referent="RBX511">
         <Properties>
           <string name="Name">Costilla del observatorio</string>
           <bool name="Anchored">true</bool>
@@ -17758,7 +17758,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX505">
+      <Item class="Part" referent="RBX512">
         <Properties>
           <string name="Name">Costilla del observatorio</string>
           <bool name="Anchored">true</bool>
@@ -17795,7 +17795,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX506">
+      <Item class="Part" referent="RBX513">
         <Properties>
           <string name="Name">Costilla del observatorio</string>
           <bool name="Anchored">true</bool>
@@ -17832,7 +17832,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX507">
+      <Item class="Part" referent="RBX514">
         <Properties>
           <string name="Name">Costilla del observatorio</string>
           <bool name="Anchored">true</bool>
@@ -17869,7 +17869,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX508">
+      <Item class="Part" referent="RBX515">
         <Properties>
           <string name="Name">Estrella del archivo</string>
           <bool name="Anchored">true</bool>
@@ -17906,7 +17906,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX509">
+      <Item class="Part" referent="RBX516">
         <Properties>
           <string name="Name">Estrella del archivo</string>
           <bool name="Anchored">true</bool>
@@ -17943,7 +17943,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX510">
+      <Item class="Part" referent="RBX517">
         <Properties>
           <string name="Name">Estrella del archivo</string>
           <bool name="Anchored">true</bool>
@@ -18022,7 +18022,44 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX471">
+      <Item class="Part" referent="RBX470">
+        <Properties>
+          <string name="Name">Puente antiguo</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <float name="Transparency">1</float>
+          <token name="Material">800</token>
+          <Color3uint8 name="Color3uint8">4282935909</Color3uint8>
+          <token name="shape">1</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <token name="FrontSurface">0</token>
+          <token name="BackSurface">0</token>
+          <token name="LeftSurface">0</token>
+          <token name="RightSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0.000000</X>
+            <Y>0.280000</Y>
+            <Z>-52.000000</Z>
+            <R00>0.965926</R00>
+            <R01>-0.000000</R01>
+            <R02>-0.258819</R02>
+            <R10>0.000000</R10>
+            <R11>1.000000</R11>
+            <R12>0.000000</R12>
+            <R20>0.258819</R20>
+            <R21>-0.000000</R21>
+            <R22>0.965926</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>4.500000</X>
+            <Y>0.560000</Y>
+            <Z>3.100000</Z>
+          </Vector3>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX472">
         <Properties>
           <string name="Name">Runas del sendero</string>
           <bool name="Anchored">true</bool>
@@ -18061,6 +18098,43 @@
       </Item>
       <Item class="Part" referent="RBX473">
         <Properties>
+          <string name="Name">Puente antiguo</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <float name="Transparency">1</float>
+          <token name="Material">800</token>
+          <Color3uint8 name="Color3uint8">4282935909</Color3uint8>
+          <token name="shape">1</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <token name="FrontSurface">0</token>
+          <token name="BackSurface">0</token>
+          <token name="LeftSurface">0</token>
+          <token name="RightSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>1.750000</X>
+            <Y>0.280000</Y>
+            <Z>-55.400000</Z>
+            <R00>0.965926</R00>
+            <R01>-0.000000</R01>
+            <R02>-0.258819</R02>
+            <R10>0.000000</R10>
+            <R11>1.000000</R11>
+            <R12>0.000000</R12>
+            <R20>0.258819</R20>
+            <R21>-0.000000</R21>
+            <R22>0.965926</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>4.500000</X>
+            <Y>0.560000</Y>
+            <Z>3.100000</Z>
+          </Vector3>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX475">
+        <Properties>
           <string name="Name">Runas del sendero</string>
           <bool name="Anchored">true</bool>
           <bool name="CanCollide">false</bool>
@@ -18096,7 +18170,44 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX475">
+      <Item class="Part" referent="RBX476">
+        <Properties>
+          <string name="Name">Puente antiguo</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <float name="Transparency">1</float>
+          <token name="Material">800</token>
+          <Color3uint8 name="Color3uint8">4282935909</Color3uint8>
+          <token name="shape">1</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <token name="FrontSurface">0</token>
+          <token name="BackSurface">0</token>
+          <token name="LeftSurface">0</token>
+          <token name="RightSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>3.500000</X>
+            <Y>0.280000</Y>
+            <Z>-58.800000</Z>
+            <R00>0.965926</R00>
+            <R01>-0.000000</R01>
+            <R02>-0.258819</R02>
+            <R10>0.000000</R10>
+            <R11>1.000000</R11>
+            <R12>0.000000</R12>
+            <R20>0.258819</R20>
+            <R21>-0.000000</R21>
+            <R22>0.965926</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>4.500000</X>
+            <Y>0.560000</Y>
+            <Z>3.100000</Z>
+          </Vector3>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX478">
         <Properties>
           <string name="Name">Runas del sendero</string>
           <bool name="Anchored">true</bool>
@@ -18133,7 +18244,44 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX477">
+      <Item class="Part" referent="RBX479">
+        <Properties>
+          <string name="Name">Puente antiguo</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <float name="Transparency">1</float>
+          <token name="Material">800</token>
+          <Color3uint8 name="Color3uint8">4282935909</Color3uint8>
+          <token name="shape">1</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <token name="FrontSurface">0</token>
+          <token name="BackSurface">0</token>
+          <token name="LeftSurface">0</token>
+          <token name="RightSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>5.250000</X>
+            <Y>0.280000</Y>
+            <Z>-62.200000</Z>
+            <R00>0.965926</R00>
+            <R01>-0.000000</R01>
+            <R02>-0.258819</R02>
+            <R10>0.000000</R10>
+            <R11>1.000000</R11>
+            <R12>0.000000</R12>
+            <R20>0.258819</R20>
+            <R21>-0.000000</R21>
+            <R22>0.965926</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>4.500000</X>
+            <Y>0.560000</Y>
+            <Z>3.100000</Z>
+          </Vector3>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX481">
         <Properties>
           <string name="Name">Runas del sendero</string>
           <bool name="Anchored">true</bool>
@@ -18170,7 +18318,44 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX479">
+      <Item class="Part" referent="RBX482">
+        <Properties>
+          <string name="Name">Puente antiguo</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <float name="Transparency">1</float>
+          <token name="Material">800</token>
+          <Color3uint8 name="Color3uint8">4282935909</Color3uint8>
+          <token name="shape">1</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <token name="FrontSurface">0</token>
+          <token name="BackSurface">0</token>
+          <token name="LeftSurface">0</token>
+          <token name="RightSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>7.000000</X>
+            <Y>0.280000</Y>
+            <Z>-65.600000</Z>
+            <R00>0.965926</R00>
+            <R01>-0.000000</R01>
+            <R02>-0.258819</R02>
+            <R10>0.000000</R10>
+            <R11>1.000000</R11>
+            <R12>0.000000</R12>
+            <R20>0.258819</R20>
+            <R21>-0.000000</R21>
+            <R22>0.965926</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>4.500000</X>
+            <Y>0.560000</Y>
+            <Z>3.100000</Z>
+          </Vector3>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX484">
         <Properties>
           <string name="Name">Runas del sendero</string>
           <bool name="Anchored">true</bool>
@@ -18207,7 +18392,44 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX481">
+      <Item class="Part" referent="RBX485">
+        <Properties>
+          <string name="Name">Puente antiguo</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <float name="Transparency">1</float>
+          <token name="Material">800</token>
+          <Color3uint8 name="Color3uint8">4282935909</Color3uint8>
+          <token name="shape">1</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <token name="FrontSurface">0</token>
+          <token name="BackSurface">0</token>
+          <token name="LeftSurface">0</token>
+          <token name="RightSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>8.750000</X>
+            <Y>0.280000</Y>
+            <Z>-69.000000</Z>
+            <R00>0.965926</R00>
+            <R01>-0.000000</R01>
+            <R02>-0.258819</R02>
+            <R10>0.000000</R10>
+            <R11>1.000000</R11>
+            <R12>0.000000</R12>
+            <R20>0.258819</R20>
+            <R21>-0.000000</R21>
+            <R22>0.965926</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>4.500000</X>
+            <Y>0.560000</Y>
+            <Z>3.100000</Z>
+          </Vector3>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX487">
         <Properties>
           <string name="Name">Runas del sendero</string>
           <bool name="Anchored">true</bool>
@@ -18241,6 +18463,43 @@
             <X>2.600000</X>
             <Y>0.080000</Y>
             <Z>0.480000</Z>
+          </Vector3>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="RBX488">
+        <Properties>
+          <string name="Name">Puente antiguo</string>
+          <bool name="Anchored">true</bool>
+          <bool name="CanCollide">false</bool>
+          <bool name="CanTouch">false</bool>
+          <float name="Transparency">1</float>
+          <token name="Material">800</token>
+          <Color3uint8 name="Color3uint8">4282935909</Color3uint8>
+          <token name="shape">1</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <token name="FrontSurface">0</token>
+          <token name="BackSurface">0</token>
+          <token name="LeftSurface">0</token>
+          <token name="RightSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>10.500000</X>
+            <Y>0.280000</Y>
+            <Z>-72.400000</Z>
+            <R00>0.965926</R00>
+            <R01>-0.000000</R01>
+            <R02>-0.258819</R02>
+            <R10>0.000000</R10>
+            <R11>1.000000</R11>
+            <R12>0.000000</R12>
+            <R20>0.258819</R20>
+            <R21>-0.000000</R21>
+            <R22>0.965926</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>4.500000</X>
+            <Y>0.560000</Y>
+            <Z>3.100000</Z>
           </Vector3>
         </Properties>
       </Item>
@@ -18332,7 +18591,7 @@
         </Properties>
       </Item>
     </Item>
-    <Item class="Part" referent="RBX484">
+    <Item class="Part" referent="RBX491">
       <Properties>
         <string name="Name">SelloSimple</string>
         <bool name="Anchored">true</bool>
@@ -18369,7 +18628,7 @@
         </Vector3>
       </Properties>
     </Item>
-    <Item class="Part" referent="RBX485">
+    <Item class="Part" referent="RBX492">
       <Properties>
         <string name="Name">Aguja</string>
         <bool name="Anchored">true</bool>
@@ -18406,7 +18665,7 @@
         </Vector3>
       </Properties>
     </Item>
-    <Item class="Part" referent="RBX486">
+    <Item class="Part" referent="RBX493">
       <Properties>
         <string name="Name">SelloDoble</string>
         <bool name="Anchored">true</bool>
@@ -18443,7 +18702,7 @@
         </Vector3>
       </Properties>
     </Item>
-    <Item class="Part" referent="RBX487">
+    <Item class="Part" referent="RBX494">
       <Properties>
         <string name="Name">Aguja</string>
         <bool name="Anchored">true</bool>
@@ -18480,7 +18739,7 @@
         </Vector3>
       </Properties>
     </Item>
-    <Item class="Part" referent="RBX488">
+    <Item class="Part" referent="RBX495">
       <Properties>
         <string name="Name">Aguja</string>
         <bool name="Anchored">true</bool>
@@ -18517,11 +18776,11 @@
         </Vector3>
       </Properties>
     </Item>
-    <Item class="Model" referent="RBX511">
+    <Item class="Model" referent="RBX518">
       <Properties>
         <string name="Name">PolillaFaro</string>
       </Properties>
-      <Item class="Part" referent="RBX512">
+      <Item class="Part" referent="RBX519">
         <Properties>
           <string name="Name">Abdomen</string>
           <bool name="Anchored">true</bool>
@@ -18558,7 +18817,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX513">
+      <Item class="Part" referent="RBX520">
         <Properties>
           <string name="Name">Ala de hoja</string>
           <bool name="Anchored">true</bool>
@@ -18595,7 +18854,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX514">
+      <Item class="Part" referent="RBX521">
         <Properties>
           <string name="Name">Ala de hoja</string>
           <bool name="Anchored">true</bool>
@@ -18632,7 +18891,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX515">
+      <Item class="Part" referent="RBX522">
         <Properties>
           <string name="Name">Ala de hoja</string>
           <bool name="Anchored">true</bool>
@@ -18669,7 +18928,7 @@
           </Vector3>
         </Properties>
       </Item>
-      <Item class="Part" referent="RBX516">
+      <Item class="Part" referent="RBX523">
         <Properties>
           <string name="Name">Ala de hoja</string>
           <bool name="Anchored">true</bool>

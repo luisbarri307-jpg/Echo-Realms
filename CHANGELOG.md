@@ -5,6 +5,7 @@
 - El generador reproduce el mundo y el modelo generado se valida como XML.
 - El arnés de misión informa claramente si falta la CLI de Luau y acepta una ruta o un ejecutable disponible en `PATH`.
 - Los archivos de bloqueo de Studio quedan excluidos del control de versiones.
+- El puente antiguo permanece oculto y sin colisión hasta completar El Despertar.
 
 ## v0.1 · El Despertar de Sylvara · 2 de diciembre de 2026
 

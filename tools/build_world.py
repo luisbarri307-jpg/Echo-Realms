@@ -146,6 +146,8 @@ def build_world():
         part(trail, "Piedra del eco", (x, 0.2, z), (4.5, 0.4, 3.1), stone, SLATE, yaw=-15)
         part(echoes, "Runas del sendero", (x, 0.43, z), (2.6, 0.08, 0.48),
              (250, 208, 132), NEON, yaw=-15, transparency=1, collide=False)
+        part(echoes, "Puente antiguo", (x, 0.28, z), (4.5, 0.56, 3.1),
+             stone, SLATE, yaw=-15, transparency=1, collide=False)
     part(temple, "Monolito del mirador", (11, 3.5, -76), (3, 7, 3), stone, SLATE, yaw=45)
     part(temple, "Corona del mirador", (11, 7.35, -76), (3.2, 0.8, 3.2), mint, NEON, yaw=45)
     for x, name, count_marks in ((-23, "SelloSimple", 1), (23, "SelloDoble", 2)):

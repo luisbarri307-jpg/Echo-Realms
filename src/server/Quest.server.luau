@@ -20,52 +20,52 @@ activation.Name = "ActivateResonance"
 local lastAttempt = {}
 
 Players.PlayerRemoving:Connect(function(player)
-    lastAttempt[player] = nil
+	lastAttempt[player] = nil
 end)
 
 activation.OnServerEvent:Connect(function(player)
-    if player:GetAttribute(Resonance.CompleteAttribute) == true then
-        return
-    end
+	if player:GetAttribute(Resonance.CompleteAttribute) == true then
+		return
+	end
 
-    local now = os.clock()
-    if now - (lastAttempt[player] or -math.huge) < Resonance.Cooldown then
-        return
-    end
-    lastAttempt[player] = now
+	local now = os.clock()
+	if now - (lastAttempt[player] or -math.huge) < Resonance.Cooldown then
+		return
+	end
+	lastAttempt[player] = now
 
-    local character = player.Character
-    local root = character and character:FindFirstChild("HumanoidRootPart")
-    local humanoid = character and character:FindFirstChildOfClass("Humanoid")
-    if not root or not root:IsA("BasePart") or not humanoid or humanoid.Health <= 0 then
-        return
-    end
+	local character = player.Character
+	local root = character and character:FindFirstChild("HumanoidRootPart")
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	if not root or not root:IsA("BasePart") or not humanoid or humanoid.Health <= 0 then
+		return
+	end
 
-    local scanned = player:GetAttribute("EcoDescubierto") == true
-    local target = crystal
-    if scanned then
-        local twin = workspace.Sylvara.SelloDoble
-        local single = workspace.Sylvara.SelloSimple
-        if (root.Position - single.Position).Magnitude < (root.Position - twin.Position).Magnitude then
-            target = single
-        else
-            target = twin
-        end
-    end
-    if not Resonance.inRange((root.Position - target.Position).Magnitude) then
-        activation:FireClient(player, "OutOfRange")
-        return
-    end
+	local scanned = player:GetAttribute("EcoDescubierto") == true
+	local target = crystal
+	if scanned then
+		local twin = workspace.Sylvara.SelloDoble
+		local single = workspace.Sylvara.SelloSimple
+		if (root.Position - single.Position).Magnitude < (root.Position - twin.Position).Magnitude then
+			target = single
+		else
+			target = twin
+		end
+	end
+	if not Resonance.inRange((root.Position - target.Position).Magnitude) then
+		activation:FireClient(player, "OutOfRange")
+		return
+	end
 
-    if not scanned then
-        player:SetAttribute("EcoDescubierto", true)
-    elseif target == workspace.Sylvara.SelloSimple then
-        activation:FireClient(player, "WrongSeal")
-    else
-        player:SetAttribute("FragmentosDeEco", 3)
-        player:SetAttribute("Experiencia", 40)
-        player:SetAttribute(Resonance.CompleteAttribute, true)
-    end
+	if not scanned then
+		player:SetAttribute("EcoDescubierto", true)
+	elseif target == workspace.Sylvara.SelloSimple then
+		activation:FireClient(player, "WrongSeal")
+	else
+		player:SetAttribute("FragmentosDeEco", 3)
+		player:SetAttribute("Experiencia", 40)
+		player:SetAttribute(Resonance.CompleteAttribute, true)
+	end
 end)
 
 activation.Parent = ReplicatedStorage
