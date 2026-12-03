@@ -7,6 +7,8 @@
 - Los archivos de bloqueo de Studio quedan excluidos del control de versiones.
 - El puente antiguo permanece oculto y sin colisión hasta completar El Despertar.
 - La activación del puente ahora la valida el servidor y se aplica a las siete piezas compartidas.
+- El progreso de Eco, 40 EXP, tres fragmentos y la misión completada se guardan mediante DataStore cuando el lugar está publicado y API Services está habilitado.
+- La creación del DataStore quedó limitada a servidores publicados, evitando bloqueos de inicialización en Studio local.
 
 ## v0.1 · El Despertar de Sylvara · 2 de diciembre de 2026
 

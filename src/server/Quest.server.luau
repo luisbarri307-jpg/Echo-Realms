@@ -1,7 +1,18 @@
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Lighting = game:GetService("Lighting")
+local RunService = game:GetService("RunService")
 local Resonance = require(ReplicatedStorage:WaitForChild("EchoShared"):WaitForChild("Resonance"))
+local DataStoreService
+pcall(function()
+	DataStoreService = game:GetService("DataStoreService")
+end)
+
+local saveStore
+if DataStoreService and not RunService:IsStudio() then
+	saveStore = DataStoreService:GetDataStore("EchoRealms_PlayerData", "v1")
+end
+local playerData = {}
 local crystal = workspace:WaitForChild("Sylvara"):WaitForChild("ResonanceCrystal")
 local bridge = workspace:WaitForChild("Sylvara"):WaitForChild("EchoBridge")
 
@@ -15,6 +26,61 @@ local function setBridgeUnlocked(unlocked)
 end
 
 setBridgeUnlocked(false)
+
+local function loadPlayer(player)
+	if not saveStore then
+		return
+	end
+
+	local success, data = pcall(function()
+		return saveStore:GetAsync("player_" .. player.UserId)
+	end)
+	if not success or type(data) ~= "table" then
+		return
+	end
+
+	playerData[player] = data
+	for _, attribute in { Resonance.CompleteAttribute, "EcoDescubierto", "FragmentosDeEco", "Experiencia" } do
+		local value = data[attribute]
+		if typeof(value) == "number" or typeof(value) == "boolean" then
+			player:SetAttribute(attribute, value)
+		end
+	end
+	if player:GetAttribute(Resonance.CompleteAttribute) == true then
+		setBridgeUnlocked(true)
+	end
+end
+
+local function savePlayer(player)
+	if not saveStore then
+		return
+	end
+
+	local data = {
+		version = 1,
+		[Resonance.CompleteAttribute] = player:GetAttribute(Resonance.CompleteAttribute) == true,
+		EcoDescubierto = player:GetAttribute("EcoDescubierto") == true,
+		FragmentosDeEco = tonumber(player:GetAttribute("FragmentosDeEco")) or 0,
+		Experiencia = tonumber(player:GetAttribute("Experiencia")) or 0,
+	}
+
+	pcall(function()
+		saveStore:UpdateAsync("player_" .. player.UserId, function(previous)
+			previous = type(previous) == "table" and previous or {}
+			if data.version > (previous.version or 0) then
+				return data
+			end
+			if data[Resonance.CompleteAttribute] and not previous[Resonance.CompleteAttribute] then
+				return data
+			end
+			if data.Experiencia > (tonumber(previous.Experiencia) or 0) then
+				return data
+			end
+			return previous
+		end)
+	end)
+	playerData[player] = data
+end
 
 Lighting.ClockTime = 15.8
 Lighting.Brightness = 2
@@ -33,6 +99,27 @@ local lastAttempt = {}
 
 Players.PlayerRemoving:Connect(function(player)
 	lastAttempt[player] = nil
+	savePlayer(player)
+	playerData[player] = nil
+end)
+
+if Players.PlayerAdded then
+	Players.PlayerAdded:Connect(loadPlayer)
+end
+if Players.GetPlayers then
+	for _, player in Players:GetPlayers() do
+		task.defer(loadPlayer, player)
+	end
+end
+
+pcall(function()
+	game:BindToClose(function()
+		if Players.GetPlayers then
+			for _, player in Players:GetPlayers() do
+				savePlayer(player)
+			end
+		end
+	end)
 end)
 
 activation.OnServerEvent:Connect(function(player)
@@ -71,6 +158,7 @@ activation.OnServerEvent:Connect(function(player)
 
 	if not scanned then
 		player:SetAttribute("EcoDescubierto", true)
+		savePlayer(player)
 	elseif target == workspace.Sylvara.SelloSimple then
 		activation:FireClient(player, "WrongSeal")
 	else
@@ -78,6 +166,7 @@ activation.OnServerEvent:Connect(function(player)
 		player:SetAttribute("Experiencia", 40)
 		player:SetAttribute(Resonance.CompleteAttribute, true)
 		setBridgeUnlocked(true)
+		savePlayer(player)
 	end
 end)
 
