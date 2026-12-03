@@ -1,0 +1,13 @@
+{
+  "name": "ECHO REALMS",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": { "$className": "Workspace", "Sylvara": { "$path": "world/Sylvara.rbxmx" } },
+    "ReplicatedStorage": { "$className": "ReplicatedStorage", "EchoShared": { "$path": "src/shared" } },
+    "ServerScriptService": { "$className": "ServerScriptService", "EchoServer": { "$path": "src/server" } },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": { "$className": "StarterPlayerScripts", "EchoClient": { "$path": "src/client" } }
+    }
+  }
+}

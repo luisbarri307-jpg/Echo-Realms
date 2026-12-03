@@ -1,0 +1,16 @@
+# Cambios
+
+## Pendiente de publicación
+
+- El generador reproduce el mundo y el modelo generado se valida como XML.
+- El arnés de misión informa claramente si falta la CLI de Luau y acepta una ruta o un ejecutable disponible en `PATH`.
+- Los archivos de bloqueo de Studio quedan excluidos del control de versiones.
+
+## v0.1 · El Despertar de Sylvara · 2 de diciembre de 2026
+
+- La base recuperada incluía aparición segura, bosque, faroles, altar y mirador.
+- Eco revela una inscripción. Pulso permite elegir entre dos sellos distinguibles por el número de agujas. El sello incorrecto ofrece una pista para volver a intentarlo.
+- Resolver el sello doble desbloquea el diario, una proyección y la iluminación del sendero. El servidor asigna 40 EXP y tres fragmentos al explorador.
+- La región incorpora una cascada junto al manantial. El HUD admite teclado, mando y activación táctil.
+- Una polilla faro avanza con el explorador por el sendero. El brazal muestra el núcleo del guante y el HUD permite reducir efectos.
+- El monolito del mirador añade una última pista al diario.
